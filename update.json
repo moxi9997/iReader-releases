@@ -3,12 +3,12 @@
   "versionName": "1.0.0-rc10.2.28-voice.22-online",
   "tagName": "v1.0.0-rc10.2.28-voice.22",
   "title": "iReader v1.0.0-rc10.2.28-voice.22（精简设置与极简更新界面）",
-  "publishedAt": "2026-12-04T21:10:31+08:00",
-  "notes": "- 移除设置页语音模型配置与数据导入导出功能，设置界面更清爽专注\n- 精简在线更新弹窗界面，去除冗余源配置项，一键检查并更新\n- 保留系统离线朗读、启动自动静默检查与断点续传",
+  "publishedAt": "2026-12-04T21:17:32+08:00",
+  "notes": "- 移除设置页语音模型配置与数据导入导出功能，设置界面更清爽专注\n- 精简在线更新弹窗界面，去除冗余源配置项，一键检查并更新\n- 修复重新检查更新时弹窗高度与背景版本行抖动",
   "apkName": "iReader-online.apk",
   "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.0.0-rc10.2.28-voice.22/iReader-online.apk",
   "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.0.0-rc10.2.28-voice.22",
   "sizeBytes": 3436621,
-  "sha256": "62ddb0b59a51acb23250e4ff70595974785e0c0813f6eee545c420cecc738312",
+  "sha256": "a34f32e0fb8540954bc20727e8ed70fcab2dee2b36554aba5cc5ec7d5441356a",
   "mirrors": []
 }
