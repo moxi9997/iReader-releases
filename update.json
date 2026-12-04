@@ -3,12 +3,12 @@
   "versionName": "1.1.0",
   "tagName": "v1.1.0",
   "title": "iReader v1.1.0",
-  "publishedAt": "2026-12-04T21:22:45+08:00",
-  "notes": "- 精简版本号为标准语义版本 v1.1.0\n- 移除冗余设置项，精简在线更新界面并消除检查更新时的弹窗与背景跳变\n- 支持公开国内加速源自动静默检查与断点续传",
+  "publishedAt": "2026-12-04T22:12:03+08:00",
+  "notes": "- 精简版本号为标准语义版本 v1.1.0\n- 移除冗余设置项，精简在线更新界面并消除检查更新时的弹窗与背景跳变\n- 优化首次检查更新与下载测速为真·首胜即返并发竞速，消除慢节点阻塞等待",
   "apkName": "iReader-online.apk",
   "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.1.0/iReader-online.apk",
   "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.1.0",
   "sizeBytes": 3436593,
-  "sha256": "56ffbb07c65448bc77deb69a584c2f8c0ae34924182543c5ecf7103c12429de8",
+  "sha256": "1c7910cc501b941fedfda30d366c1aa1100535ab476a94403a4e7845572d7f38",
   "mirrors": []
 }
