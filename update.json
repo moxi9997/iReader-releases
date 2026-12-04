@@ -1,0 +1,14 @@
+{
+  "versionCode": 73,
+  "versionName": "1.0.0-rc10.2.28-voice.20-online",
+  "tagName": "v1.0.0-rc10.2.28-voice.20",
+  "title": "iReader v1.0.0-rc10.2.28-voice.20",
+  "publishedAt": "2026-12-04T09:12:00+08:00",
+  "notes": "- 书架智能筛选与自定义分组、多选批量分组\n- 划线与笔记 Markdown 一键复制与 SAF 导出 .md\n- 深色/茶褐液态玻璃与阅读器目录玻璃抽屉精修",
+  "apkName": "iReader-online.apk",
+  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.0.0-rc10.2.28-voice.20/iReader-online.apk",
+  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.0.0-rc10.2.28-voice.20",
+  "sizeBytes": 3518541,
+  "sha256": "6b83a6b190485cda8d39c26e88248e964a74c1d7894b56e6755494de4a466d86",
+  "mirrors": []
+}
