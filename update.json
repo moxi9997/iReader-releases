@@ -1,14 +1,14 @@
 {
-  "versionCode": 77,
-  "versionName": "1.1.1",
-  "tagName": "v1.1.1",
-  "title": "iReader v1.1.1",
-  "publishedAt": "2026-12-06T13:50:17+08:00",
-  "notes": "- 精简应用，移除语音阅读相关功能与代码。\n- 优化目录滚动绘制，降低 CPU 占用，改善高刷新率下的流畅度。\n- 统一维护支持应用内更新的联网版，本地书籍仍可断网阅读。",
+  "versionCode": 78,
+  "versionName": "1.1.2",
+  "tagName": "v1.1.2",
+  "title": "iReader v1.1.2",
+  "publishedAt": "2026-12-06T16:25:04+08:00",
+  "notes": "- 全应用升级为「墨黑留白 · 极简出版感」配色体系，同步更新桌面图标、插图与液态玻璃底栏灰度层次\n- 新增设置页「自选」主题实时自定义配色器，支持 8×2 精选纸墨色块与圆角自由调色弹窗（RGB 滑块 + 十六进制色码）\n- 移除书籍时联动清理对应的划线笔记与书架分组，并在统计页自动回收历史孤儿笔记\n- 优化导入反馈界面为轻量原生弹窗，进一步降低内存与渲染资源占用",
   "apkName": "iReader-online.apk",
-  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.1.1/iReader-online.apk",
-  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.1.1",
+  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.1.2/iReader-online.apk",
+  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.1.2",
   "sizeBytes": 3419125,
-  "sha256": "f2d6f8c85388fdd385d0648df8e5e9a85411021bfd8f429a45542b4c288424f0",
+  "sha256": "1799d08b51cecb75f766fc66427d28d88a20aa8d622358d6a6a29f282da88f66",
   "mirrors": []
 }
