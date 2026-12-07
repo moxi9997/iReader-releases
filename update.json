@@ -1,14 +1,14 @@
 {
-  "versionCode": 80,
-  "versionName": "1.1.4",
-  "tagName": "v1.1.4",
-  "title": "iReader v1.1.4",
-  "publishedAt": "2026-12-07T22:37:59+08:00",
-  "notes": "- 修复阅读统计页「近 7 天阅读」高柱子导致底部基线与星期标签错位的问题\n- 近 7 天柱顶时长超过 1 小时改为简短小时制展示（如 1.2h、7.6h、8h），不足 1 小时保持分钟显示",
+  "versionCode": 81,
+  "versionName": "1.1.5",
+  "tagName": "v1.1.5",
+  "title": "iReader v1.1.5",
+  "publishedAt": "2026-12-07T23:52:40+08:00",
+  "notes": "- 为独立目录抽屉窗口开启 GPU 硬件加速，修复高刷屏（120Hz）滑动长目录时的掉帧与卡顿\n- 优化目录抽屉遮罩动画、章节列表行复用及右侧快速滚动条重绘频率，滑动与开关抽屉更顺滑省电",
   "apkName": "iReader-online.apk",
-  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.1.4/iReader-online.apk",
-  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.1.4",
+  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.1.5/iReader-online.apk",
+  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.1.5",
   "sizeBytes": 3435509,
-  "sha256": "1a2aee5feac03d3ee80b0b4229dcecd11a123366762b80b8c3c9a78d8ed72c26",
+  "sha256": "e892e576f15652df6f12c75cfcddb64fe90d0e601287d5f33fcfdb6eb3323a0c",
   "mirrors": []
 }
