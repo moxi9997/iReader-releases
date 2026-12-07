@@ -1,14 +1,14 @@
 {
-  "versionCode": 79,
-  "versionName": "1.1.3",
-  "tagName": "v1.1.3",
-  "title": "iReader v1.1.3",
-  "publishedAt": "2026-12-06T17:06:51+08:00",
-  "notes": "- 书架长按书籍就地弹出圆角快捷菜单（置顶、加入分组、改名、详情、多选、移除）\n- 书架筛选/分组与排序下拉菜单全面升级为圆角主题自适应浮层，可滚动且不遮挡标题与底栏\n- 统一移除确认、改名、新建与管理分组等全套圆角弹窗视觉风格\n- 重构分组管理与删除体验：支持长按横排分组胶囊直接重命名或删除，管理弹窗独立「改名 / 删除」按钮并就地刷新",
+  "versionCode": 80,
+  "versionName": "1.1.4",
+  "tagName": "v1.1.4",
+  "title": "iReader v1.1.4",
+  "publishedAt": "2026-12-07T22:37:59+08:00",
+  "notes": "- 修复阅读统计页「近 7 天阅读」高柱子导致底部基线与星期标签错位的问题\n- 近 7 天柱顶时长超过 1 小时改为简短小时制展示（如 1.2h、7.6h、8h），不足 1 小时保持分钟显示",
   "apkName": "iReader-online.apk",
-  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.1.3/iReader-online.apk",
-  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.1.3",
+  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.1.4/iReader-online.apk",
+  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.1.4",
   "sizeBytes": 3435509,
-  "sha256": "f2a02ccd1f633c8ed855668805ff41af8e87939a715b8b42a4fdcad1dec28d92",
+  "sha256": "1a2aee5feac03d3ee80b0b4229dcecd11a123366762b80b8c3c9a78d8ed72c26",
   "mirrors": []
 }
