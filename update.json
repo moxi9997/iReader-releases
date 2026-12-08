@@ -1,14 +1,14 @@
 {
-  "versionCode": 81,
-  "versionName": "1.1.5",
-  "tagName": "v1.1.5",
-  "title": "iReader v1.1.5",
-  "publishedAt": "2026-12-07T23:52:40+08:00",
-  "notes": "- 为独立目录抽屉窗口开启 GPU 硬件加速，修复高刷屏（120Hz）滑动长目录时的掉帧与卡顿\n- 优化目录抽屉遮罩动画、章节列表行复用及右侧快速滚动条重绘频率，滑动与开关抽屉更顺滑省电",
+  "versionCode": 82,
+  "versionName": "1.2.0",
+  "tagName": "v1.2.0",
+  "title": "iReader v1.2.0",
+  "publishedAt": "2026-12-08T23:50:23+08:00",
+  "notes": "- 目录页全面升级：支持章节搜索（兼容章名关键字与阿拉伯/中文数字互查）、一键定位当前章与正/倒序切换，轻柔无框排版更协调\n- 修复阅读设置面板左右滑动掉帧：重构零布局跟手指示条、启用滑动期不透明页位图缓存并消除手势冲突\n- 书内全文搜索大幅提速：新增原始文本预筛跳过未命中章节解析、流式首批快出与大小写不敏感匹配，优化搜索栏交互\n- 清零全仓最后 3 处旧原生弹窗与菜单（点击区域单选、脚注/错误提示、TXT 编码选择），全 App 视觉风格彻底统一",
   "apkName": "iReader-online.apk",
-  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.1.5/iReader-online.apk",
-  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.1.5",
+  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.2.0/iReader-online.apk",
+  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.2.0",
   "sizeBytes": 3435509,
-  "sha256": "e892e576f15652df6f12c75cfcddb64fe90d0e601287d5f33fcfdb6eb3323a0c",
+  "sha256": "c614c9e80d649b96dbcd656a02959ae3533fda084bf6039a4ac97b178fe85536",
   "mirrors": []
 }
