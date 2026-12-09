@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "version": 2,
+  "minAppVersionCode": 84,
+  "updatedAt": "2026-12-10",
+  "sources": [
+    {
+      "bookSourceUrl": "https://www.dbxsd.com",
+      "bookSourceName": "独步小说网",
+      "bookSourceGroup": "精选默认",
+      "enabled": true,
+      "searchUrl": "/plus/search.php?q={{key}}",
+      "ruleSearch": {
+        "bookList": "tbody tr",
+        "name": "td:first-child a@text##《|》",
+        "author": "td:nth-child(2)@text",
+        "bookUrl": "td:first-child a@href"
+      },
+      "ruleBookInfo": {
+        "name": "meta[property=og:novel:book_name]@content||#info h1@text",
+        "author": "meta[property=og:novel:author]@content",
+        "intro": "meta[property=og:description]@content",
+        "lastChapter": "meta[property=og:novel:latest_chapter_name]@content",
+        "coverUrl": "meta[property=og:image]@content"
+      },
+      "ruleToc": {
+        "chapterList": "#all-chapter a",
+        "chapterName": "text",
+        "chapterUrl": "href"
+      },
+      "ruleContent": {
+        "content": "#cont-body@html",
+        "nextContentUrl": ".page a:contains(下一页)@href"
+      }
+    },
+    {
+      "bookSourceUrl": "http://www.iinbqg.com",
+      "bookSourceName": "新笔趣阁",
+      "bookSourceGroup": "备用",
+      "enabled": false,
+      "searchUrl": "/modules/article/search.php?s=0000&q={{key}}",
+      "ruleSearch": {
+        "bookList": ".grid tr",
+        "name": "td:first-child a@text",
+        "author": "td:nth-child(3)@text",
+        "bookUrl": "td:first-child a@href"
+      },
+      "ruleBookInfo": {
+        "name": "meta[property=og:novel:book_name]@content||#info h1@text",
+        "author": "meta[property=og:novel:author]@content",
+        "intro": "meta[property=og:description]@content",
+        "lastChapter": "meta[property=og:novel:latest_chapter_name]@content",
+        "coverUrl": "meta[property=og:image]@content"
+      },
+      "ruleToc": {
+        "chapterList": "#list dd a",
+        "chapterName": "text",
+        "chapterUrl": "href"
+      },
+      "ruleContent": {
+        "content": "#content@html",
+        "replaceRegex": "(?m)^.*(?:最快更新|最新网址|笔趣阁.*最新章节).*$"
+      }
+    },
+    {
+      "bookSourceUrl": "http://www.aixiashu.la",
+      "bookSourceName": "爱下书网",
+      "bookSourceGroup": "备用",
+      "enabled": false,
+      "searchUrl": "/modules/article/search.php,{\"method\":\"POST\",\"body\":\"searchkey={{key}}\"}",
+      "ruleSearch": {
+        "bookList": "tbody tr",
+        "name": "td:first-child a@text",
+        "author": "td:nth-child(3)@text",
+        "bookUrl": "td:first-child a@href"
+      },
+      "ruleBookInfo": {
+        "name": "meta[property=og:novel:book_name]@content||#info h1@text",
+        "author": "meta[property=og:novel:author]@content",
+        "intro": "meta[property=og:description]@content",
+        "lastChapter": "meta[property=og:novel:latest_chapter_name]@content",
+        "coverUrl": "meta[property=og:image]@content"
+      },
+      "ruleToc": {
+        "chapterList": "#list dt:nth-of-type(2) ~ dd a",
+        "chapterName": "text",
+        "chapterUrl": "href"
+      },
+      "ruleContent": {
+        "content": "#content@html"
+      }
+    },
+    {
+      "bookSourceUrl": "https://gutendex.com",
+      "bookSourceName": "古登堡公版书库",
+      "bookSourceGroup": "公版示例",
+      "enabled": false,
+      "searchUrl": "https://gutendex.com/books/?search={{key}}",
+      "_builtInMode": "gutendex"
+    },
+    {
+      "bookSourceUrl": "https://zh.wikisource.org",
+      "bookSourceName": "中文维基文库",
+      "bookSourceGroup": "公版示例",
+      "enabled": false,
+      "searchUrl": "https://zh.wikisource.org/w/api.php?action=query&list=search&srsearch={{key}}&format=json",
+      "_builtInMode": "wikisource_zh"
+    }
+  ]
+}
