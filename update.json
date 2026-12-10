@@ -1,14 +1,14 @@
 {
-  "versionCode": 89,
-  "versionName": "1.4.5",
-  "tagName": "v1.4.5",
-  "title": "iReader v1.4.5",
-  "publishedAt": "2026-12-10T14:57:39+08:00",
-  "notes": "# iReader v1.4.5\n\n- 修复在线小说跳章加载期间重新打开目录后，列表可能一直无法滑动的问题。\n- 正文加载期间仍可浏览、搜索和滚动目录；点选章节会提示稍后选择，加载完成后可直接跳章。\n- 沿用现有加载和动画机制，没有增加轮询、后台任务或额外缓存。",
+  "versionCode": 90,
+  "versionName": "1.4.6",
+  "tagName": "v1.4.6",
+  "title": "iReader v1.4.6",
+  "publishedAt": "2026-12-10T16:14:48+08:00",
+  "notes": "# iReader v1.4.6\n\n- 书源书籍新增“在线”标识，书架列表、继续阅读和书籍详情也能区分在线来源。\n- 长按在线书籍或进入书籍详情可选择“离线缓存”，查看进度并逐章缓存整本，自动跳过已有章节。\n- 支持暂停和继续；关闭面板或退到后台时暂停，已完成章节保留，缓存后可离线阅读。\n- 每次下载一章，复用现有章节文件；不增加后台常驻服务、轮询或数据库迁移。",
   "apkName": "iReader-online.apk",
-  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.5/iReader-online.apk",
-  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.5",
+  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.6/iReader-online.apk",
+  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.6",
   "sizeBytes": 3568466,
-  "sha256": "9651d16beb087a4ea7e131c6581fee65f5f0748182bd5e1b8cb73fb529d2dda6",
+  "sha256": "71ecc1850db38dd16f07ba6d68ff426a136bdda9d4c15926199f5a3a92fb8b48",
   "mirrors": []
 }
