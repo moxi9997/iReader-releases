@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": 3,
+  "version": 4,
   "minAppVersionCode": 84,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "sources": [
     {
       "bookSourceUrl": "https://www.dbxsd.com",
@@ -105,6 +105,219 @@
       "enabled": false,
       "searchUrl": "https://zh.wikisource.org/w/api.php?action=query&list=search&srsearch={{key}}&format=json",
       "_builtInMode": "wikisource_zh"
+    },
+    {
+      "bookSourceUrl": "http://www.yetianlian.info",
+      "bookSourceName": "小说",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "http://www.yetianlian.info/s.php?ie=utf-8&q={{key}}",
+      "ruleSearch": {
+        "bookList": "class.bookbox",
+        "name": "class.bookname@text",
+        "author": "class.author@text",
+        "bookUrl": "a@href",
+        "lastChapter": "class.update@text",
+        "kind": "class.cat@text",
+        "coverUrl": "img@src"
+      },
+      "ruleBookInfo": {
+        "name": "h2@text",
+        "author": "span.1@text",
+        "intro": "class.intro@text",
+        "lastChapter": "span.last.1@text",
+        "coverUrl": "img@src"
+      },
+      "ruleToc": {
+        "chapterList": "dd",
+        "chapterName": "a@text",
+        "chapterUrl": "a@href"
+      },
+      "ruleContent": {
+        "content": "div#content.showtxt@text",
+        "nextContentUrl": "text.下一章@href"
+      }
+    },
+    {
+      "bookSourceUrl": "https://m.shufahouse.com",
+      "bookSourceName": "📚 红叶书斋",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "/s.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"post\",\n  \"body\": \"s={{key}}&type=articlename\"\n}",
+      "ruleSearch": {
+        "bookList": ".line",
+        "name": "a.1@text",
+        "author": "textNodes##.*/",
+        "bookUrl": "a.1@href",
+        "kind": "a.0@text##\\[|\\]|小说",
+        "coverUrl": "a.1@href##.+\\D((\\d+)\\d{3})\\D##http://img.shufahouse.com/$2/$1/$1s.jpg###"
+      },
+      "ruleBookInfo": {
+        "name": ".block_txt2@h2@text",
+        "author": ".block_txt2@p.2@text",
+        "intro": ".intro_info@html##免费阅读|最新更新",
+        "lastChapter": ".block_txt2@a.3@text##正文卷.|正文.|VIP卷.|默认卷.|卷_|VIP章节.|免费章节.|章节目录.|最新章节.|[\\(（【].*?[求更票谢乐发订合补加架字修Kk].*?[】）\\)]",
+        "tocUrl": "text.查看目录@href",
+        "coverUrl": ".block_img2@img@src"
+      },
+      "ruleToc": {
+        "chapterList": ".chapter@li@a",
+        "chapterName": "text##正文卷.|正文.|VIP卷.|默认卷.|卷_|VIP章节.|免费章节.|章节目录.|最新章节.|[\\(（【].*?[求更票谢乐发订合补加架字修Kk].*?[】）\\)]",
+        "chapterUrl": "href",
+        "nextTocUrl": "text.下一页@href"
+      },
+      "ruleContent": {
+        "content": "#nr1@html",
+        "nextContentUrl": "text.下一页@href",
+        "replaceRegex": "##请收藏：.*|（温馨提示：请关闭畅读或阅读模式，否则内容无法正常显示）|\\s*[\\(（]本章完[\\)）]\\s*|&nb|&n|&|.*sp; |.*/>"
+      }
+    },
+    {
+      "bookSourceUrl": "https://www.biquge7.top",
+      "bookSourceName": "🌸 笔趣阁[biquge7]",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "https://www.biquge7.top/search?keyword={{key}}",
+      "ruleSearch": {
+        "bookList": "class.tui_1_item",
+        "name": "class.tui_1_item@a@text",
+        "bookUrl": "class.tui_1_item@a@href",
+        "coverUrl": "class.tui_1_item@img@src"
+      },
+      "ruleBookInfo": {
+        "author": "class.up@span.0@text",
+        "intro": "p.0@text",
+        "lastChapter": "class.upd@a@text"
+      },
+      "ruleToc": {
+        "chapterList": "class.list@li@tag.a",
+        "chapterName": "text",
+        "chapterUrl": "href"
+      },
+      "ruleContent": {
+        "content": "class.text@textNodes",
+        "nextContentUrl": "class.mulu@a.2@href"
+      }
+    },
+    {
+      "bookSourceUrl": "http://www.uidzhx.com",
+      "bookSourceName": "👍 奇书网",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "/search.html?searchkey={{key}}",
+      "ruleSearch": {
+        "bookList": "tbody@tag.tr!0",
+        "name": "tag.td.1@text",
+        "author": "tag.td.2@text",
+        "bookUrl": "tag.a.0@href",
+        "lastChapter": "tag.td.3@text",
+        "kind": "tag.td.4@text",
+        "coverUrl": "tag.a.0@href##.+\\D((\\d+)\\d{3})\\D##http://www.uidzhx.com/files/article/image/$2/$1/$1s.jpg###"
+      },
+      "ruleBookInfo": {
+        "tocUrl": "text.在线阅读@href"
+      },
+      "ruleToc": {
+        "chapterList": "id.info@tag.li",
+        "chapterName": "tag.a@text",
+        "chapterUrl": "tag.a@href"
+      },
+      "ruleContent": {
+        "content": "id.content1@html",
+        "replaceRegex": "##最新网址.*"
+      }
+    },
+    {
+      "bookSourceUrl": "http://www.aixiashu.org",
+      "bookSourceName": "🌐 爱下书网",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "/modules/article/search.php,{\n  \"method\": \"post\",\n  \"body\": \"searchkey={{key}}\"\n}",
+      "ruleSearch": {
+        "bookList": "tbody@tr!0",
+        "name": "td.0@text",
+        "author": "td.2@text",
+        "bookUrl": "a.0@href",
+        "lastChapter": "td.1@text##正文卷.|正文.|VIP卷.|默认卷.|卷_|VIP章节.|免费章节.|章节目录.|最新章节.|[\\(（【].*?[求更票谢乐发订合补加架字修Kk].*?[】）\\)]",
+        "kind": "td.5:4@text",
+        "coverUrl": "a.0@href##.+\\D((\\d+)\\d{3})\\D##/files/article/image/$2/$1/$1s.jpg###"
+      },
+      "ruleBookInfo": {
+        "name": "[property$=book_name]@content",
+        "author": "[property$=author]@content",
+        "intro": "[property$=description]@content##(^|[。！？]+[”」）】]?)##$1<br>",
+        "lastChapter": "[property$=latest_chapter_name]@content##正文卷.|正文.|VIP卷.|默认卷.|卷_|VIP章节.|免费章节.|章节目录.|最新章节.|[\\(（【].*?[求更票谢乐发订合补加架字修Kk].*?[】）\\)]",
+        "coverUrl": "[property$=image]@content"
+      },
+      "ruleToc": {
+        "chapterList": "#list@dd@a",
+        "chapterName": "text##正文卷.|正文.|VIP卷.|默认卷.|卷_|VIP章节.|免费章节.|章节目录.|最新章节.|[\\(（【].*?[求更票谢乐发订合补加架字修Kk].*?[】）\\)]",
+        "chapterUrl": "href"
+      },
+      "ruleContent": {
+        "content": "#content@textNodes"
+      }
+    },
+    {
+      "bookSourceUrl": "https://m.qingrenyouxi.com",
+      "bookSourceName": "💗 情人游戏",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "/s.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"post\",\n  \"body\": \"s={{key}}&type=articlename\"\n}",
+      "ruleSearch": {
+        "bookList": ".search_list",
+        "name": "a.0@text",
+        "author": "a.2@text",
+        "bookUrl": "a.0@href",
+        "kind": "a.1@text",
+        "coverUrl": "a.0@href##.+\\D((\\d+)\\d{3})\\D##http://img.qingrenyouxi.com/image/$2/$1/$1s.jpg###"
+      },
+      "ruleBookInfo": {
+        "name": ".catalog1 h1@text",
+        "author": ".tab p.0@text",
+        "intro": ".jj p@html##(^|[。！？]+[”」）】]?)##$1<br>",
+        "lastChapter": ".tab a@text",
+        "coverUrl": ".tu img@src"
+      },
+      "ruleToc": {
+        "chapterList": ".info_chapters li a",
+        "chapterName": "text",
+        "chapterUrl": "href",
+        "nextTocUrl": "option!0@value"
+      },
+      "ruleContent": {
+        "content": "#novelcontent@html"
+      }
+    },
+    {
+      "bookSourceUrl": "https://m.zhulang.com",
+      "bookSourceName": "逐浪网手机版",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "https://m.zhulang.com/search/index.html?k={{key}}",
+      "ruleSearch": {
+        "bookList": "id.ret-list@li",
+        "name": "h3@text",
+        "author": "h4@text",
+        "bookUrl": "a@href",
+        "coverUrl": "img@data-src"
+      },
+      "ruleBookInfo": {
+        "name": "tag.h3.0@text",
+        "author": "class.yellow@text",
+        "intro": "id.bk-brief@p@text",
+        "tocUrl": "text.开始阅读@href",
+        "coverUrl": "class.bk-info@img@data-src"
+      },
+      "ruleToc": {
+        "chapterList": "class.idx-ol@a",
+        "chapterName": "text",
+        "chapterUrl": "href",
+        "nextTocUrl": "class.blue.0@option!0@value"
+      },
+      "ruleContent": {
+        "content": "class.rd-txt@p@text"
+      }
     }
   ]
 }
