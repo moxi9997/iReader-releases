@@ -1,14 +1,14 @@
 {
-  "versionCode": 87,
-  "versionName": "1.4.3",
-  "tagName": "v1.4.3",
-  "title": "iReader v1.4.3",
-  "publishedAt": "2026-12-10T01:35:10+08:00",
-  "notes": "# iReader v1.4.3\n\n- 网络响应改为流式解码，减少下载大文件时的完整字节缓冲与复制。\n- 书源订阅输入面板复用现有窗口，减少额外窗口和图形缓冲。\n- 停止搜书、关闭书源页面或取消目录加载时，主动取消对应请求；取消不再继续尝试订阅镜像。\n- 书源相关请求共用最多四个执行名额，快速重复搜索也不叠加下载并发。\n- 保留 UTF-8、GBK、GZIP 和响应大小保护，默认书源仍可独立更新。\n\n书籍、阅读进度、书源开关和自定义规则继续保留；不新增运行时依赖或后台轮询。",
+  "versionCode": 88,
+  "versionName": "1.4.4",
+  "tagName": "v1.4.4",
+  "title": "iReader v1.4.4",
+  "publishedAt": "2026-12-10T13:21:53+08:00",
+  "notes": "# iReader v1.4.4\n\n- 修复书源导入小说没有段落首行缩进的问题，正文首行默认缩进两字，并随字号、字距和字体调整。\n- 已缓存章节直接生效，保留正文原文及书签、笔记的字符坐标。\n- 章节标题保留原排版，已有段首空白的正文不重复增加缩进。",
   "apkName": "iReader-online.apk",
-  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.3/iReader-online.apk",
-  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.3",
+  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.4/iReader-online.apk",
+  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.4",
   "sizeBytes": 3568466,
-  "sha256": "0f58e00f9f2d4c7b45808f0a3334ca34ba4b26c8dafaf310b7538a73441050d5",
+  "sha256": "51970a8b66d0dc403d37228bd002cdea5e5886552955799a05e4509853917828",
   "mirrors": []
 }
