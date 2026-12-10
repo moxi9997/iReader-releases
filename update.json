@@ -1,14 +1,14 @@
 {
-  "versionCode": 94,
-  "versionName": "1.4.10",
-  "tagName": "v1.4.10",
-  "title": "iReader v1.4.10",
-  "publishedAt": "2026-12-10T22:16:10+08:00",
-  "notes": "# iReader v1.4.10\n\n- 整本离线缓存提速。上一章的下载和写盘时间计入请求间隔，响应较慢的书源也能在上一章完成后及时请求下一章。暂停、续传和自动重试均可继续使用。\n- 「阅读偏好」新增下滑动作，可选「添加书签」或「显示状态栏」，默认添加书签。左右翻页时可从正文下滑。上下滚动时可从页面顶部的标题附近下滑，也可在全书开头从正文下滑。正文中部照常滚动。手势显示的状态栏约 4 秒后自动收起。\n- 「打开阅读菜单时显示状态栏」可单独开启。开启后，点击正文弹出上下菜单时会一并显示手机状态栏，收起菜单后恢复全屏。默认关闭。",
+  "versionCode": 95,
+  "versionName": "1.4.11",
+  "tagName": "v1.4.11",
+  "title": "iReader v1.4.11",
+  "publishedAt": "2026-12-10T22:38:03+08:00",
+  "notes": "# iReader v1.4.11\n\n- 选择下拉「显示状态栏」后，达到触发距离再松手即可查看系统状态栏。拖动过程静默，约 4 秒后恢复全屏。下拉添加书签保留拖动提示、触感和保存结果。\n- 点击正文打开阅读菜单时，顶栏底色连续覆盖到系统时间、电量图标和摄像头挖孔周围，随菜单一起显隐。状态栏图标随主题切换深浅。",
   "apkName": "iReader-online.apk",
-  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.10/iReader-online.apk",
-  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.10",
+  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.11/iReader-online.apk",
+  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.11",
   "sizeBytes": 3585158,
-  "sha256": "42844d08067df9a869cf6af28d2a14d98169516b2cf7b5d5b7eddb29c4985d8d",
+  "sha256": "6d5d5e89b3a49b6412de3696f1df05be51badfdee369a389a5f0c91b29fc3bd0",
   "mirrors": []
 }
