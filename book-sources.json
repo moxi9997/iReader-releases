@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 4,
+  "version": 5,
   "minAppVersionCode": 84,
   "updatedAt": "2026-12-11",
   "sources": [
@@ -256,37 +256,6 @@
       },
       "ruleContent": {
         "content": "#content@textNodes"
-      }
-    },
-    {
-      "bookSourceUrl": "https://m.qingrenyouxi.com",
-      "bookSourceName": "💗 情人游戏",
-      "bookSourceGroup": "体检通过",
-      "enabled": true,
-      "searchUrl": "/s.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"post\",\n  \"body\": \"s={{key}}&type=articlename\"\n}",
-      "ruleSearch": {
-        "bookList": ".search_list",
-        "name": "a.0@text",
-        "author": "a.2@text",
-        "bookUrl": "a.0@href",
-        "kind": "a.1@text",
-        "coverUrl": "a.0@href##.+\\D((\\d+)\\d{3})\\D##http://img.qingrenyouxi.com/image/$2/$1/$1s.jpg###"
-      },
-      "ruleBookInfo": {
-        "name": ".catalog1 h1@text",
-        "author": ".tab p.0@text",
-        "intro": ".jj p@html##(^|[。！？]+[”」）】]?)##$1<br>",
-        "lastChapter": ".tab a@text",
-        "coverUrl": ".tu img@src"
-      },
-      "ruleToc": {
-        "chapterList": ".info_chapters li a",
-        "chapterName": "text",
-        "chapterUrl": "href",
-        "nextTocUrl": "option!0@value"
-      },
-      "ruleContent": {
-        "content": "#novelcontent@html"
       }
     },
     {
