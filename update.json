@@ -1,14 +1,14 @@
 {
-  "versionCode": 95,
-  "versionName": "1.4.11",
-  "tagName": "v1.4.11",
-  "title": "iReader v1.4.11",
-  "publishedAt": "2026-12-10T22:38:03+08:00",
-  "notes": "# iReader v1.4.11\n\n- 选择下拉「显示状态栏」后，达到触发距离再松手即可查看系统状态栏。拖动过程静默，约 4 秒后恢复全屏。下拉添加书签保留拖动提示、触感和保存结果。\n- 点击正文打开阅读菜单时，顶栏底色连续覆盖到系统时间、电量图标和摄像头挖孔周围，随菜单一起显隐。状态栏图标随主题切换深浅。",
+  "versionCode": 96,
+  "versionName": "1.4.12",
+  "tagName": "v1.4.12",
+  "title": "iReader v1.4.12",
+  "publishedAt": "2026-12-10T23:11:46+08:00",
+  "notes": "# iReader v1.4.12\n\n- 长篇在线书籍整本缓存提速。对于按章提供正文的书源，开始或恢复下载时还缺至少 64 章，就同时下载两章。已有章节直接跳过，单章超时时其他章节仍可继续下载。\n- 书源返回 HTTP 429 或 503 时，后台缓存会推迟后续章节请求，并遵守书源返回的有效等待时间。每章最多自动重试 100 次，缓存期间仍可阅读、暂停和续传。",
   "apkName": "iReader-online.apk",
-  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.11/iReader-online.apk",
-  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.11",
+  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.12/iReader-online.apk",
+  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.12",
   "sizeBytes": 3585158,
-  "sha256": "6d5d5e89b3a49b6412de3696f1df05be51badfdee369a389a5f0c91b29fc3bd0",
+  "sha256": "d6917b601af6c3797725db174a6a32375d8d6b12c7ccdac4b57f2a09f8861330",
   "mirrors": []
 }
