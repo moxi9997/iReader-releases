@@ -1,14 +1,14 @@
 {
-  "versionCode": 88,
-  "versionName": "1.4.4",
-  "tagName": "v1.4.4",
-  "title": "iReader v1.4.4",
-  "publishedAt": "2026-12-10T13:21:53+08:00",
-  "notes": "# iReader v1.4.4\n\n- 修复书源导入小说没有段落首行缩进的问题，正文首行默认缩进两字，并随字号、字距和字体调整。\n- 已缓存章节直接生效，保留正文原文及书签、笔记的字符坐标。\n- 章节标题保留原排版，已有段首空白的正文不重复增加缩进。",
+  "versionCode": 89,
+  "versionName": "1.4.5",
+  "tagName": "v1.4.5",
+  "title": "iReader v1.4.5",
+  "publishedAt": "2026-12-10T14:57:39+08:00",
+  "notes": "# iReader v1.4.5\n\n- 修复在线小说跳章加载期间重新打开目录后，列表可能一直无法滑动的问题。\n- 正文加载期间仍可浏览、搜索和滚动目录；点选章节会提示稍后选择，加载完成后可直接跳章。\n- 沿用现有加载和动画机制，没有增加轮询、后台任务或额外缓存。",
   "apkName": "iReader-online.apk",
-  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.4/iReader-online.apk",
-  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.4",
+  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.5/iReader-online.apk",
+  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.5",
   "sizeBytes": 3568466,
-  "sha256": "51970a8b66d0dc403d37228bd002cdea5e5886552955799a05e4509853917828",
+  "sha256": "9651d16beb087a4ea7e131c6581fee65f5f0748182bd5e1b8cb73fb529d2dda6",
   "mirrors": []
 }
