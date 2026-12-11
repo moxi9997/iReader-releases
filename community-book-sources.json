@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "community",
-  "version": 1,
+  "version": 2,
   "minAppVersionCode": 84,
   "updatedAt": "2026-12-11",
   "sources": [
@@ -334,6 +334,125 @@
       "ruleContent": {
         "content": "id.content@html",
         "replaceRegex": "##http://www.yetianlian.com.*.html|请记住本书首发.*"
+      }
+    },
+    {
+      "bookSourceUrl": "https://m.eyushuwu.com",
+      "bookSourceName": "御书屋",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "/s.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"body\": \"type=articlename&s={{key}}&submit=\"\n}",
+      "ruleSearch": {
+        "bookList": "class.search_list",
+        "name": "tag.a.0@text",
+        "author": "tag.a.2@text",
+        "bookUrl": "tag.a.0@href",
+        "kind": "tag.a.1@text",
+        "coverUrl": "##href=\"/(\\d+)/(\\d+)/\"##http://img.eyushuwu.com/image/$1/$2/$2s.jpg###"
+      },
+      "ruleBookInfo": {
+        "name": "class.catalog1@tag.h1@text",
+        "author": "class.tab@class.p1@text##作者.",
+        "intro": "class.p2.1@textNodes",
+        "lastChapter": "class.tab@class.p3@tag.a@text",
+        "coverUrl": "class.tu@tag.img@src"
+      },
+      "ruleToc": {
+        "chapterList": "class.info_chapters@tag.ul.1@tag.li@tag.a",
+        "chapterName": "text",
+        "chapterUrl": "href",
+        "nextTocUrl": "text.下一页@href"
+      },
+      "ruleContent": {
+        "content": "id.novelcontent@textNodes##大家可以到全文阅读|校风港|ROU.*|-"
+      }
+    },
+    {
+      "bookSourceUrl": "http://www.aixiawx.com/#玄奇",
+      "bookSourceName": "md♛-爱下文学无详情",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "http://www.aixiawx.com/modules/article/search.php?searchkey={{key}}&searchtype=articlename",
+      "ruleSearch": {
+        "bookList": "tag.tr!0",
+        "name": "tag.a.0@text",
+        "author": "class.even.1@text",
+        "bookUrl": "@get:{h}",
+        "lastChapter": "{{@@tag.a.2@text}} {{@@class.odd.2@text}}",
+        "kind": "class.odd.2@text",
+        "coverUrl": "@get:{h}##(/\\d+)(/\\d+)/##/files/article/image$1$2$2s.jpg"
+      },
+      "ruleBookInfo": {
+        "intro": "meta[property~=\"og:description\"]@content"
+      },
+      "ruleToc": {
+        "chapterList": "id.list@tag.a",
+        "chapterName": "text",
+        "chapterUrl": "href"
+      },
+      "ruleContent": {
+        "content": "id.content@textNodes"
+      }
+    },
+    {
+      "bookSourceUrl": "http://www.botaodz.com",
+      "bookSourceName": "快眼看书botaodz",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "/modules/article/search.php?searchkey={{key}}",
+      "ruleSearch": {
+        "bookList": "class.librarylist@tag.li",
+        "name": "class.novelname@text",
+        "author": "class.info@tag.span.1@text##作者：",
+        "bookUrl": "tag.a.0@href",
+        "lastChapter": "class.last@tag.a@text",
+        "intro": "class.intro@text",
+        "coverUrl": "tag.img.0@src"
+      },
+      "ruleBookInfo": {
+        "name": "[property=\"og:novel:book_name\"]@content",
+        "author": "[property=\"og:novel:author\"]@content",
+        "intro": "[property=\"og:description\"]@content##各位书友要是觉得.+",
+        "lastChapter": "[property=\"og:novel:latest_chapter_name\"]@content",
+        "coverUrl": "[property=\"og:image\"]@content"
+      },
+      "ruleToc": {
+        "chapterList": "class.hide@tag.a",
+        "chapterName": "text##(?<=\\d章\\h)\\d+(\\+\\d+)?[，、]|(?<!^|[章卷部集]\\h?|[零一二三四五六七八九十][、\\h])[（［【\\{\\[\\(](?![一二三四五六七八九十]{1,3}\\W$|\\d{1,3}\\D$|[上中下完终续]\\W)[^（［【\\{\\[\\(]+|^(?=请\\w{0,2}假|解释|上架|推封|新书)\\S{2,}$",
+        "chapterUrl": "href"
+      },
+      "ruleContent": {
+        "content": "id.chaptercontent@textNodes"
+      }
+    },
+    {
+      "bookSourceUrl": "http://www.biquge001.com",
+      "bookSourceName": "笔趣阁",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "http://www.biquge001.com/modules/article/search.php?searchkey={{key}}&page={{page}},{\n  \"charset\": \"gbk\"\n}",
+      "ruleSearch": {
+        "bookList": "class.grid@tag.tr",
+        "name": "tag.td.0@tag.a@text",
+        "author": "tag.td.2@text",
+        "bookUrl": "tag.td.0@tag.a@href",
+        "lastChapter": "tag.td.1@tag.a@text",
+        "kind": "tag.td.4@text&&\ntag.td.5@text"
+      },
+      "ruleBookInfo": {
+        "name": "id.info@tag.h1@text",
+        "author": "id.info@tag.p.0@tag.a@text",
+        "intro": "id.intro@text",
+        "lastChapter": "id.info@tag.p.3@tag.a@text",
+        "coverUrl": "id.fmimg@img@src"
+      },
+      "ruleToc": {
+        "chapterList": "id.list@tag.dd",
+        "chapterName": "tag.a@text",
+        "chapterUrl": "tag.a@href"
+      },
+      "ruleContent": {
+        "content": "id.content@html##笔趣阁 最新永久.*相互转告，谢谢！"
       }
     }
   ]
