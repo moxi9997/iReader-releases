@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 5,
+  "version": 6,
   "minAppVersionCode": 84,
   "updatedAt": "2026-12-11",
   "sources": [
@@ -286,6 +286,69 @@
       },
       "ruleContent": {
         "content": "class.rd-txt@p@text"
+      }
+    },
+    {
+      "bookSourceUrl": "http://wap.dingdiansk.com",
+      "bookSourceName": "顶点中文❶",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "http://wap.dingdiansk.com/s.php?keyword={{key}}&t=1",
+      "ruleSearch": {
+        "bookList": "class.recommend mybook@tag.div",
+        "name": "tag.a@tag.p.0@text",
+        "author": "tag.a@tag.p.1@text##.*者：",
+        "bookUrl": "class.hot_sale@tag.a@href",
+        "lastChapter": "tag.a@tag.p.2@text",
+        "kind": "tag.a@tag.p.1@text"
+      },
+      "ruleBookInfo": {
+        "name": "class.title@tag.strong@text",
+        "author": "class.synopsisArea_detail@tag.p.0@text",
+        "tocUrl": "class.recommend@tag.h2.1@tag.a@href",
+        "coverUrl": "class.synopsisArea_detail@tag.img@src"
+      },
+      "ruleToc": {
+        "chapterList": "class.directoryArea@tag.p!0",
+        "chapterName": "tag.a@text",
+        "chapterUrl": "tag.a@href"
+      },
+      "ruleContent": {
+        "content": "class.Readarea ReadAjax_content@textNodes##天才.*?无广告!",
+        "nextContentUrl": "class.Readpage.1@tag.a.2@href"
+      }
+    },
+    {
+      "bookSourceUrl": "http://www.yetianlian.com",
+      "bookSourceName": "🔰 夜天连看",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "http://www.yetianlian.com/s.php?ie=gbk&q={{key}}",
+      "ruleSearch": {
+        "bookList": "class.bookbox",
+        "name": "tag.h4@text",
+        "author": "class.author@text##作者：",
+        "bookUrl": "tag.a.1@href",
+        "lastChapter": "class.update@tag.a@text",
+        "intro": "tag.p@text",
+        "kind": "class.cat@text##分类：",
+        "coverUrl": "tag.img@src"
+      },
+      "ruleBookInfo": {
+        "name": "class.info@tag.h2@text",
+        "author": "class.info@tag.span.0@text##作者：",
+        "intro": "class.intro@text##简介：|作者.*",
+        "lastChapter": "class.info@class.last.1@tag.a@text&&class.info@class.last.0@text##更新时间：|..\\:.*",
+        "coverUrl": "class.cover@tag.img@src"
+      },
+      "ruleToc": {
+        "chapterList": "class.listmain@tag.dd!0:1:2:3:4:5:6:7:8:9:10:11",
+        "chapterName": "tag.a@text",
+        "chapterUrl": "tag.a@href"
+      },
+      "ruleContent": {
+        "content": "id.content@html",
+        "replaceRegex": "##http://www.yetianlian.com.*.html|请记住本书首发.*"
       }
     }
   ]
