@@ -1,14 +1,14 @@
 {
-  "versionCode": 101,
-  "versionName": "1.4.17",
-  "tagName": "v1.4.17",
-  "title": "iReader v1.4.17",
-  "publishedAt": "2026-12-11T21:37:20+08:00",
-  "notes": "# iReader v1.4.17\n\n- 新安装内置中文维基文库和古登堡书库，默认启用中文维基文库。\n- 在「书架 → 搜书 → 书源管理」点「更新拓展书源」，首次下载 11 个拓展书源，之后用同一个按钮检查更新。拓展规则可以独立更新。\n- 从旧版升级会沿用已有书源、启用状态和自定义规则。「恢复内置源」可补回已删除的内置书库。\n\n## 验证\n\n- 模拟器全新安装显示 2 个书源。手动更新后为 13 个，重复更新及重启后的数量一致。\n- 从 v1.4.16 覆盖升级，原有的 13 个书源及其中 9 个的启用状态得到保留。\n- 121 项单元测试通过。签名 APK 已逐项检查，只包含内置书源配置。",
+  "versionCode": 102,
+  "versionName": "1.4.18",
+  "tagName": "v1.4.18",
+  "title": "iReader v1.4.18",
+  "publishedAt": "2026-12-11T22:35:55+08:00",
+  "notes": "# iReader v1.4.18\n\n- 书源管理按「全部」「已启用」「已停用」显示数量。点名称或开关即可启停，支持按名称、域名或分组搜索。\n- 「更新拓展书源」可以直接从列表打开。导入在右上角，书源地址、检测结果和单项删除在行末的「⋯」里。\n- 断网、超时或测试关键词没有结果时，测活会保留原来的开关和检测记录。\n- 批量清理先列出待删除的书源，确认后才执行。已缓存的章节仍可阅读。",
   "apkName": "iReader-online.apk",
-  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.17/iReader-online.apk",
-  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.17",
+  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.18/iReader-online.apk",
+  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.18",
   "sizeBytes": 3601222,
-  "sha256": "327ca92f27bf9501ce5a468fd5831d1fcd036cb538cc9c25f2e6cc31016d7fa9",
+  "sha256": "87fb378d6ecc5a9fdc80741431c5c14f51884d4bd77fbddd0cdeaf0b42c48d45",
   "mirrors": []
 }
