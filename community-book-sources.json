@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "channel": "community",
-  "version": 2,
+  "version": 3,
   "minAppVersionCode": 84,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "sources": [
     {
       "bookSourceUrl": "https://www.dbxsd.com",
@@ -453,6 +453,34 @@
       },
       "ruleContent": {
         "content": "id.content@html##笔趣阁 最新永久.*相互转告，谢谢！"
+      }
+    },
+    {
+      "bookSourceUrl": "https://www.23hh.la",
+      "bookSourceName": "爱尚小说网",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "https://www.23hh.la/modules/article/search.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"body\": \"searchkey={{key}}&action=login\"\n}",
+      "ruleSearch": {
+        "bookList": "class.book_info||class.box@tag.div!0",
+        "name": "class.c_row@tag.span.0@tag.a.0@text||id.info@tag.h1.0@text",
+        "author": "class.c_row@tag.span.3@text||id.info@tag.span.0@text",
+        "bookUrl": "class.c_row@tag.span.0@tag.a.0@href",
+        "lastChapter": "class.c_row@tag.span.13@tag.a.0@text||id.info@tag.a.4@text",
+        "kind": "class.c_row@tag.span.5@text||",
+        "coverUrl": "class.c_row@tag.a.0@tag.img.0@src||class.pic@tag.img.0@src"
+      },
+      "ruleBookInfo": {
+        "intro": "class.book_info@class.bookinfo_intro@textNodes",
+        "coverUrl": "class.book_info@class.pic@tag.img.0@src"
+      },
+      "ruleToc": {
+        "chapterList": "class.book_list@tag.li@tag.a",
+        "chapterName": "text",
+        "chapterUrl": "href"
+      },
+      "ruleContent": {
+        "content": "id.htmlContent@textNodes"
       }
     }
   ]
