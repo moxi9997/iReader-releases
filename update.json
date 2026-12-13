@@ -1,14 +1,14 @@
 {
-  "versionCode": 111,
-  "versionName": "1.4.27",
-  "tagName": "v1.4.27",
-  "title": "iReader v1.4.27",
-  "publishedAt": "2026-12-14T00:31:41+08:00",
-  "notes": "# iReader v1.4.27\n\n- 安装包体积深度精简（约 3.6 MB → **2.5 MB**，直降 27%）：\n  - 精准排除 Readium 不可达的 `kotlin-reflect` 依赖并折叠无用反射分支，R8 同步清理调试日志与 Kotlin 空检参数名字符串；\n  - 资源语言收口为中英文（`zh`、`zh-rCN`、`en`），移除 Readium 未使用的西文无障碍字体、RTL 样式与重复 `META-INF` 元数据；\n  - 正式包仅保留真机 ABI（`arm64-v8a`、`armeabi-v7a`），完整保留零显存绘制架构与流畅体验。\n- 全仓架构重构与开源工程化治理：\n  - 清理历史过期备份模块、早期 spike 目录及 680+ 行废弃设置代码，清零全仓 Kotlin 编译警告；\n  - 拆解 8 个超长巨型文件（设置页独立为 `feature/settings/`，拆分 `EditorialChrome`、`LiquidGlass`、`ShelfDialogs`、`ReaderActivity`、`ReaderPanelView`、`LegadoRuleParser`、`AppUpdater`）；\n  - 消除全仓跨层反向依赖并统一收口全部 `SharedPreferences` 文件名常量；\n  - 新增 Apache-2.0 `LICENSE`、GitHub Actions CI 工作流、新版 `README.md`、`CONTRIBUTING.md` 与架构设计文档。",
+  "versionCode": 112,
+  "versionName": "1.4.28",
+  "tagName": "v1.4.28",
+  "title": "iReader v1.4.28",
+  "publishedAt": "2026-12-14T00:48:51+08:00",
+  "notes": "# iReader v1.4.28\n\n- 修复在线书籍加入书架时，部分书源把最新几章误解析到目录开头的问题（已在书架中的旧书可在目录页点击「刷新目录」自动纠正顺序）。\n- 新增在线书源多页目录自动翻页解析支持（兼容「下一页」链式分页与页码下拉框分页），分页书源也能完整拉取全部章节。",
   "apkName": "iReader-online.apk",
-  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.27/iReader-online.apk",
-  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.27",
+  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.28/iReader-online.apk",
+  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.28",
   "sizeBytes": 2636439,
-  "sha256": "9d1c3aec1da73a9533fe656428f40a6626f1764635ea24358845ad8641d8924c",
+  "sha256": "23501b6285a820854de46c03ab8499c0ba88918b21c6c40416f8d019dd283d75",
   "mirrors": []
 }
