@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "community",
-  "version": 4,
+  "version": 5,
   "minAppVersionCode": 84,
   "updatedAt": "2026-12-15",
   "sources": [
@@ -304,6 +304,37 @@
       "ruleContent": {
         "content": "id.content@html",
         "replaceRegex": "##http://www.yetianlian.com.*.html|请记住本书首发.*"
+      }
+    },
+    {
+      "bookSourceUrl": "https://m.eyushuwu.com",
+      "bookSourceName": "御书屋",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "/s.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"body\": \"type=articlename&s={{key}}&submit=\"\n}",
+      "ruleSearch": {
+        "bookList": "class.search_list",
+        "name": "tag.a.0@text",
+        "author": "tag.a.2@text",
+        "bookUrl": "tag.a.0@href",
+        "kind": "tag.a.1@text",
+        "coverUrl": "##href=\"/(\\d+)/(\\d+)/\"##http://img.eyushuwu.com/image/$1/$2/$2s.jpg###"
+      },
+      "ruleBookInfo": {
+        "name": "class.catalog1@tag.h1@text",
+        "author": "class.tab@class.p1@text##作者.",
+        "intro": "class.p2.1@textNodes",
+        "lastChapter": "class.tab@class.p3@tag.a@text",
+        "coverUrl": "class.tu@tag.img@src"
+      },
+      "ruleToc": {
+        "chapterList": "class.info_chapters@tag.ul.1@tag.li@tag.a",
+        "chapterName": "text",
+        "chapterUrl": "href",
+        "nextTocUrl": "text.下一页@href"
+      },
+      "ruleContent": {
+        "content": "id.novelcontent@textNodes##大家可以到全文阅读|校风港|ROU.*|-"
       }
     },
     {
