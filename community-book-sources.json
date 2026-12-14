@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "channel": "community",
-  "version": 3,
+  "version": 4,
   "minAppVersionCode": 84,
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-15",
   "sources": [
     {
       "bookSourceUrl": "https://www.dbxsd.com",
@@ -244,36 +244,6 @@
       }
     },
     {
-      "bookSourceUrl": "https://m.zhulang.com",
-      "bookSourceName": "逐浪网手机版",
-      "bookSourceGroup": "扩展书源",
-      "enabled": true,
-      "searchUrl": "https://m.zhulang.com/search/index.html?k={{key}}",
-      "ruleSearch": {
-        "bookList": "id.ret-list@li",
-        "name": "h3@text",
-        "author": "h4@text",
-        "bookUrl": "a@href",
-        "coverUrl": "img@data-src"
-      },
-      "ruleBookInfo": {
-        "name": "tag.h3.0@text",
-        "author": "class.yellow@text",
-        "intro": "id.bk-brief@p@text",
-        "tocUrl": "text.开始阅读@href",
-        "coverUrl": "class.bk-info@img@data-src"
-      },
-      "ruleToc": {
-        "chapterList": "class.idx-ol@a",
-        "chapterName": "text",
-        "chapterUrl": "href",
-        "nextTocUrl": "class.blue.0@option!0@value"
-      },
-      "ruleContent": {
-        "content": "class.rd-txt@p@text"
-      }
-    },
-    {
       "bookSourceUrl": "http://wap.dingdiansk.com",
       "bookSourceName": "顶点中文❶",
       "bookSourceGroup": "扩展书源",
@@ -334,37 +304,6 @@
       "ruleContent": {
         "content": "id.content@html",
         "replaceRegex": "##http://www.yetianlian.com.*.html|请记住本书首发.*"
-      }
-    },
-    {
-      "bookSourceUrl": "https://m.eyushuwu.com",
-      "bookSourceName": "御书屋",
-      "bookSourceGroup": "体检通过",
-      "enabled": true,
-      "searchUrl": "/s.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"body\": \"type=articlename&s={{key}}&submit=\"\n}",
-      "ruleSearch": {
-        "bookList": "class.search_list",
-        "name": "tag.a.0@text",
-        "author": "tag.a.2@text",
-        "bookUrl": "tag.a.0@href",
-        "kind": "tag.a.1@text",
-        "coverUrl": "##href=\"/(\\d+)/(\\d+)/\"##http://img.eyushuwu.com/image/$1/$2/$2s.jpg###"
-      },
-      "ruleBookInfo": {
-        "name": "class.catalog1@tag.h1@text",
-        "author": "class.tab@class.p1@text##作者.",
-        "intro": "class.p2.1@textNodes",
-        "lastChapter": "class.tab@class.p3@tag.a@text",
-        "coverUrl": "class.tu@tag.img@src"
-      },
-      "ruleToc": {
-        "chapterList": "class.info_chapters@tag.ul.1@tag.li@tag.a",
-        "chapterName": "text",
-        "chapterUrl": "href",
-        "nextTocUrl": "text.下一页@href"
-      },
-      "ruleContent": {
-        "content": "id.novelcontent@textNodes##大家可以到全文阅读|校风港|ROU.*|-"
       }
     },
     {
@@ -481,6 +420,97 @@
       },
       "ruleContent": {
         "content": "id.htmlContent@textNodes"
+      }
+    },
+    {
+      "bookSourceUrl": "http://m.rulianshi.la",
+      "bookSourceName": "不知加啥",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "s.php?q={{key}}&submit=",
+      "ruleSearch": {
+        "bookList": "class.block",
+        "name": "h2@text",
+        "author": "p.3@text##作者：",
+        "bookUrl": "a.0@href",
+        "lastChapter": "p.4@tag.a@text",
+        "kind": "p.2@text##分类：",
+        "coverUrl": "img@src"
+      },
+      "ruleBookInfo": {
+        "name": "[property=\"og:novel:book_name\"]@content",
+        "author": "[property=\"og:novel:author\"]@content",
+        "intro": "[property=\"og:description\"]@content",
+        "lastChapter": "[property=\"og:novel:latest_chapter_name\"]@content",
+        "tocUrl": "[property=\"og:novel:read_url\"]@content",
+        "coverUrl": "[property=\"og:image\"]@content"
+      },
+      "ruleToc": {
+        "chapterList": "class.cover@tag.ul.1@tag.a",
+        "chapterName": "text",
+        "chapterUrl": "href",
+        "nextTocUrl": "text.下一页@href"
+      },
+      "ruleContent": {
+        "content": "class.nr_nr@tag.div.1@textNodes",
+        "nextContentUrl": "text.下一页@href"
+      }
+    },
+    {
+      "bookSourceUrl": "http://m.yqxxs.com",
+      "bookSourceName": "🎉 言情小说",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "http://m.yqxxs.com/search.html,{\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"body\": \"searchkey={{key}}&searchtype=bookname\"\n}",
+      "ruleSearch": {
+        "bookList": "class.lists@li",
+        "name": "a@text",
+        "author": "class.intro fgreen@text##作者：|更新：.*|\\s",
+        "bookUrl": "a@href"
+      },
+      "ruleBookInfo": {
+        "name": "class.fgreen.1@text",
+        "author": "class.pdy12@tag.a.0@text",
+        "intro": "class.pd12 bg2 mgt12 f13@html",
+        "lastChapter": "class.pdy12@tag.p.4@text",
+        "tocUrl": "text.开始阅读@href",
+        "coverUrl": "class.center pdy12@img@src"
+      },
+      "ruleToc": {
+        "chapterList": "class.lists chapter_list@li!0@a",
+        "chapterName": "textNodes",
+        "chapterUrl": "href"
+      },
+      "ruleContent": {
+        "content": "id.content@html"
+      }
+    },
+    {
+      "bookSourceUrl": "http://www.kenshuwx.com",
+      "bookSourceName": "🎉 啃书阁",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "/modules/article/search.php?area=2&searchkey={{key}}&page={{page}}",
+      "ruleSearch": {
+        "bookList": "class.search-list@tag.li||class.box",
+        "name": "tag.a.1@text",
+        "author": "class.author@tag.p.0@text##作者：",
+        "bookUrl": "tag.a.1@href",
+        "lastChapter": "class.latest@tag.p.0@text##最后更新：",
+        "intro": "class.intro@@tag.p.0@text##作品简介：",
+        "coverUrl": "class.col-l@tag.img.0@src"
+      },
+      "ruleBookInfo": {
+        "intro": "class.book-intro@tag.div.0@text",
+        "tocUrl": "text.查看目录@tag.a@href"
+      },
+      "ruleToc": {
+        "chapterList": "class.clearfix chapter-list@tag.li",
+        "chapterName": "tag.a@text",
+        "chapterUrl": "tag.a@href"
+      },
+      "ruleContent": {
+        "content": "class.article-con@html##最新网址.*"
       }
     }
   ]
