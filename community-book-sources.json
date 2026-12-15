@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "community",
-  "version": 5,
+  "version": 6,
   "minAppVersionCode": 84,
   "updatedAt": "2026-12-15",
   "sources": [
@@ -488,35 +488,6 @@
       }
     },
     {
-      "bookSourceUrl": "http://m.yqxxs.com",
-      "bookSourceName": "🎉 言情小说",
-      "bookSourceGroup": "体检通过",
-      "enabled": true,
-      "searchUrl": "http://m.yqxxs.com/search.html,{\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"body\": \"searchkey={{key}}&searchtype=bookname\"\n}",
-      "ruleSearch": {
-        "bookList": "class.lists@li",
-        "name": "a@text",
-        "author": "class.intro fgreen@text##作者：|更新：.*|\\s",
-        "bookUrl": "a@href"
-      },
-      "ruleBookInfo": {
-        "name": "class.fgreen.1@text",
-        "author": "class.pdy12@tag.a.0@text",
-        "intro": "class.pd12 bg2 mgt12 f13@html",
-        "lastChapter": "class.pdy12@tag.p.4@text",
-        "tocUrl": "text.开始阅读@href",
-        "coverUrl": "class.center pdy12@img@src"
-      },
-      "ruleToc": {
-        "chapterList": "class.lists chapter_list@li!0@a",
-        "chapterName": "textNodes",
-        "chapterUrl": "href"
-      },
-      "ruleContent": {
-        "content": "id.content@html"
-      }
-    },
-    {
       "bookSourceUrl": "http://www.kenshuwx.com",
       "bookSourceName": "🎉 啃书阁",
       "bookSourceGroup": "体检通过",
@@ -542,6 +513,243 @@
       },
       "ruleContent": {
         "content": "class.article-con@html##最新网址.*"
+      }
+    },
+    {
+      "bookSourceUrl": "http://m.3322t.com",
+      "bookSourceName": "👔 御书屋网",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "https://m.3322t.com/s.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"body\": \"s={{key}}&submit=&type=articlename\"\n}",
+      "ruleSearch": {
+        "bookList": "class.searchresult@p||class.article||class.articlegeneral",
+        "name": "h6@a@text||tag.a.0@text",
+        "author": "class.author@a@text||tag.a.1@text",
+        "bookUrl": "tag.a.0@href",
+        "kind": "class.p1@text##\\[|]",
+        "coverUrl": "tag.a.0@href##.*/book/(\\d+)(\\d{3})/##http://img.3322t.com/image/$1/$1$2/$1$2s.jpg"
+      },
+      "ruleBookInfo": {
+        "intro": "class.intro@p@textNodes",
+        "lastChapter": "class.infotype@tag.p.3@a@text",
+        "tocUrl": "text.章节目录@href",
+        "coverUrl": "class.pic@img@src"
+      },
+      "ruleToc": {
+        "chapterList": "class.chapters@li@a",
+        "chapterName": "text",
+        "chapterUrl": "href",
+        "nextTocUrl": "text.下一页@href"
+      },
+      "ruleContent": {
+        "content": "id.novelcontent@p@html"
+      }
+    },
+    {
+      "bookSourceUrl": "https://m.mpo18.com",
+      "bookSourceName": "👔 脸红心跳",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "https://m.mpo18.com/s.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"body\": \"s={{key}}&submit=&type=articlename\"\n}",
+      "ruleSearch": {
+        "bookList": "class.searchresult@p||class.article||class.articlegeneral",
+        "name": "h6@a@text||tag.a.0@text",
+        "author": "class.author@text||class.p3@text",
+        "bookUrl": "a@href",
+        "intro": "class.simple@textNodes",
+        "kind": "class.p1@text##\\[|]",
+        "coverUrl": "img@src||tag.a.0@href##/book/(\\d+)(\\d{3})/##http://img.her13.com/image/$1/$1$2/$1$2s.jpg"
+      },
+      "ruleBookInfo": {
+        "intro": "class.intro@p@textNodes",
+        "lastChapter": "class.infotype@tag.p.3@a@text",
+        "tocUrl": "text.章节目录@href",
+        "coverUrl": "class.pic@img@src"
+      },
+      "ruleToc": {
+        "chapterList": "class.chapters@li@a",
+        "chapterName": "text",
+        "chapterUrl": "href",
+        "nextTocUrl": "text.下一页@href"
+      },
+      "ruleContent": {
+        "content": "id.novelcontent@p@textNodes"
+      }
+    },
+    {
+      "bookSourceUrl": "https://jpxs123.cc",
+      "bookSourceName": "精品小说网",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "/e/search/indexsearch.php,{\n  \"charset\": \"gb2312\",\n  \"method\": \"post\",\n  \"body\": \"keyboard={{key}}&show=title&classid=0\"\n}",
+      "ruleSearch": {
+        "bookList": ".bk",
+        "name": "h3@text##\\(.*",
+        "author": "##作者.([^<]+)##$1###",
+        "bookUrl": "a.0@href",
+        "intro": "p@text##简介.",
+        "kind": ".date@text",
+        "coverUrl": "img@src"
+      },
+      "ruleBookInfo": {
+        "name": ".infos h1@text##\\(.*",
+        "author": ".date a@text",
+        "intro": ".infos p@html",
+        "lastChapter": "ul.clearfix@li.-1@a@text",
+        "coverUrl": ".pic img@src"
+      },
+      "ruleToc": {
+        "chapterList": ".clearfix li a",
+        "chapterName": "text",
+        "chapterUrl": "href"
+      },
+      "ruleContent": {
+        "content": ".read_chapterDetail@html"
+      }
+    },
+    {
+      "bookSourceUrl": "https://www.sjks88.com",
+      "bookSourceName": "📦 手机看书",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "/e/search/index.php,{\n  \"charset\": \"gb2312\",\n  \"method\": \"post\",\n  \"body\": \"keyboard={{key}}&show=title&classid=0\"\n}",
+      "ruleSearch": {
+        "bookList": ".box ul li",
+        "name": "a.0@text##（.*|\\(.*",
+        "bookUrl": "a.0@href",
+        "intro": "p@text",
+        "kind": "a.1@text&&span@textNodes"
+      },
+      "ruleBookInfo": {
+        "name": ".box-artic h1@text##（.*|\\(.*",
+        "author": ".box-artic div.0@text##\\_.*",
+        "intro": ".desc@html"
+      },
+      "ruleToc": {
+        "chapterList": ".list li a",
+        "chapterName": "text",
+        "chapterUrl": "href"
+      },
+      "ruleContent": {
+        "content": ".content@html"
+      }
+    },
+    {
+      "bookSourceUrl": "https://www.bixiange.top",
+      "bookSourceName": "笔仙阁",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "/e/search/indexpage.php,{\n  \"body\": \"keyboard={{key}}&show=title&classid=0\",\n  \"charset\": \"GB2312\",\n  \"method\": \"POST\"\n}",
+      "ruleSearch": {
+        "bookList": ".clearfix li",
+        "name": "img@alt",
+        "bookUrl": ".cover a@href",
+        "intro": ".descript a@html",
+        "kind": ".tips span.1@text##大小：|时间：",
+        "coverUrl": "img@src"
+      },
+      "ruleBookInfo": {
+        "name": ".info-right@h1@text",
+        "author": ".descTip@p.1@span@text##作者：",
+        "intro": ".descInfo@p.0@html",
+        "lastChapter": ".catalog@.clearfix@li.-1@a@text",
+        "coverUrl": ".info-left@img.0@src"
+      },
+      "ruleToc": {
+        "chapterList": "[class=\"clearfix\"]@li",
+        "chapterName": "a@text",
+        "chapterUrl": "a@href"
+      },
+      "ruleContent": {
+        "content": ".content@html"
+      }
+    },
+    {
+      "bookSourceUrl": "http://wap.80zw.la",
+      "bookSourceName": "八零小说（优++）",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "/modules/article/search.php,{\n  \"body\": \"searchkey={{key}}\",\n  \"charset\": \"UTF-8\",\n  \"method\": \"POST\"\n}",
+      "ruleSearch": {
+        "bookList": ".line",
+        "name": "a@text",
+        "author": "ownText##.*\\/",
+        "bookUrl": "a@href",
+        "kind": "ownText##\\[|\\].*",
+        "coverUrl": "a@href##/((\\d+)\\d{3})/##http://wap.80zw.la/$2/$1/$1s.jpg"
+      },
+      "ruleBookInfo": {
+        "name": "a.1@text",
+        "author": "text.作者@text##作者：",
+        "intro": ".intro_info@text##最新章节推荐地址.*",
+        "lastChapter": "p.-1@text",
+        "tocUrl": "text.查看更多章节@href",
+        "coverUrl": "img@src"
+      },
+      "ruleToc": {
+        "chapterList": "dl dd a",
+        "chapterName": "text",
+        "chapterUrl": "href",
+        "nextTocUrl": "option@value||text.下一页@href"
+      },
+      "ruleContent": {
+        "content": "#nr1@html",
+        "nextContentUrl": "text.下一页@href",
+        "replaceRegex": "##求书网.*|txt下载.*"
+      }
+    },
+    {
+      "bookSourceUrl": "https://kakuyomu.jp",
+      "bookSourceName": "风扇枕说（日+）",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "/search?q={{key}}&page={{page}}",
+      "ruleSearch": {
+        "bookList": "class.NewBox_borderSize-bb-m__wEqyb",
+        "name": "class. Gap_size-4s__F67Nf Gap_direction-x__RsHk8@text",
+        "author": "class.WorkTitle_workLabelAuthor__Kxy5E@children@text",
+        "bookUrl": "class. Gap_size-4s__F67Nf Gap_direction-x__RsHk8@tag.a@href",
+        "kind": "class.Meta_metaTruncatedItem__X_PoQ@text"
+      },
+      "ruleBookInfo": {
+        "intro": "class.CollapseTextWithKakuyomuLinks_lineHeight-m__sr9Tu@text"
+      },
+      "ruleToc": {
+        "chapterList": "class.WorkTocSection_link__ocg9K",
+        "chapterName": "class.WorkTocSection_title__H2007@text##《　|　》",
+        "chapterUrl": "tag.a@href"
+      },
+      "ruleContent": {
+        "content": "class.widget-episode-inner@tag.p@text"
+      }
+    },
+    {
+      "bookSourceUrl": "http://www.xbotaodz.com",
+      "bookSourceName": "快眼看书（优+）",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "/modules/article/search.php?searchkey={{key}}",
+      "ruleSearch": {
+        "bookList": "class.librarylist@tag.li",
+        "name": "class.info@tag.span.0@tag.a@text",
+        "author": "class.info@tag.span.1@text",
+        "bookUrl": "class.info@tag.span.0@tag.a@href",
+        "lastChapter": "class.last@tag.a@text",
+        "coverUrl": "class.pt-ll-l@tag.a@tag.img@src"
+      },
+      "ruleBookInfo": {
+        "name": "class.w-left@tag.h1@text",
+        "author": "class.novelinfo-l@tag.li.0@text##作者：",
+        "intro": "class.novelintro@text",
+        "coverUrl": "class.novelinfo-r@tag.a@tag.img@src"
+      },
+      "ruleToc": {
+        "chapterList": "class.fulldir@tag.ul@tag.li@tag.a",
+        "chapterName": "text",
+        "chapterUrl": "href"
+      },
+      "ruleContent": {
+        "content": "id.chaptercontent@textNodes"
       }
     }
   ]
