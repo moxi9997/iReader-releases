@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "channel": "community",
-  "version": 7,
+  "version": 8,
   "minAppVersionCode": 84,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "sources": [
     {
       "bookSourceUrl": "https://www.dbxsd.com",
@@ -659,6 +659,96 @@
       "ruleContent": {
         "content": "id.chaptercontent@textNodes"
       }
+    },
+    {
+      "bookSourceUrl": "https://m.56zw.com",
+      "bookSourceName": "五六中文",
+      "enabled": true,
+      "searchUrl": "https://m.56zw.com/s.php,{\n  \"body\": \"keyword={{key}}&t=1\",\n  \"charset\": \"GBK\",\n  \"method\": \"POST\",\n  \"webView\": true\n}",
+      "ruleSearch": {
+        "bookList": "class.recommend mybook@a",
+        "name": "p.0@text",
+        "author": "p.1@text##(.*)\\| 作者：",
+        "bookUrl": "href",
+        "lastChapter": "p.2@text##.*连载 \\| \\更新：|",
+        "kind": "p.1@text##\\| 作者：(.*)"
+      },
+      "ruleBookInfo": {
+        "author": "p.0@text",
+        "intro": ".review@text",
+        "lastChapter": "a@text",
+        "coverUrl": "class.synopsisArea_detail@tag.img@src"
+      },
+      "ruleToc": {
+        "chapterList": "class.directoryArea.1@p a",
+        "chapterName": "text",
+        "chapterUrl": "href",
+        "nextTocUrl": "class.right@href||text.下一页@href"
+      },
+      "ruleContent": {
+        "content": "#chaptercontent@textNodes",
+        "nextContentUrl": "text.下一章@href",
+        "replaceRegex": "##第.*章.*第(.*)页|继续阅读。|第(.*)页"
+      },
+      "bookSourceGroup": "体检通过"
+    },
+    {
+      "bookSourceUrl": "http://www.x23us.us",
+      "bookSourceName": "🎉 顶点小说",
+      "enabled": true,
+      "searchUrl": "http://www.x23us.us/modules/article/search.php?q={{key}},{\n  \"charset\": \"utf-8\"\n}",
+      "ruleSearch": {
+        "bookList": "class.grid@tag.tr!0",
+        "name": "class.odd.0@tag.a.0@text",
+        "author": "class.odd.1@text",
+        "bookUrl": "class.odd.0@tag.a.0@href",
+        "lastChapter": "class.even@tag.a.0@text"
+      },
+      "ruleBookInfo": {
+        "name": "id.content@tag.h1.0@text##\\s*全文阅读",
+        "author": "class.fl@tag.td.1@text",
+        "intro": "id.intro@text",
+        "coverUrl": "id.fmimg@tag.img.0@src"
+      },
+      "ruleToc": {
+        "chapterList": "id.list@tag.dd@tag.a",
+        "chapterName": "text",
+        "chapterUrl": "href"
+      },
+      "ruleContent": {
+        "content": "id.content@html"
+      },
+      "bookSourceGroup": "体检通过"
+    },
+    {
+      "bookSourceUrl": "http://www.booksky.cc#",
+      "bookSourceName": "快眼看书",
+      "enabled": true,
+      "searchUrl": "http://www.booksky.cc/modules/article/search.php?searchkey={{key}}",
+      "ruleSearch": {
+        "bookList": "class.librarylist@tag.li",
+        "name": "class.info@tag.span.0@tag.a@text",
+        "author": "class.info@tag.span.1@text",
+        "bookUrl": "class.info@tag.span.0@tag.a@href",
+        "lastChapter": "class.last@tag.a@text",
+        "coverUrl": "class.pt-ll-l@tag.a@tag.img@src"
+      },
+      "ruleBookInfo": {
+        "name": "class.w-left@tag.h1@text",
+        "author": "class.novelinfo-l@tag.li.0@text##作者：",
+        "intro": "class.novelintro@text##各位书友要是.*",
+        "lastChapter": "class.novelinfo-l@li@a@text",
+        "coverUrl": "class.novelinfo-r@tag.a@tag.img@src"
+      },
+      "ruleToc": {
+        "chapterList": "class.fulldir@tag.ul@tag.li@tag.a",
+        "chapterName": "text",
+        "chapterUrl": "href"
+      },
+      "ruleContent": {
+        "content": "id.chaptercontent@textNodes"
+      },
+      "bookSourceGroup": "体检通过"
     }
   ]
 }
