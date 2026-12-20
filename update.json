@@ -1,14 +1,14 @@
 {
-  "versionCode": 113,
-  "versionName": "1.4.29",
-  "tagName": "v1.4.29",
-  "title": "iReader v1.4.29",
-  "publishedAt": "2026-12-16T01:33:28+08:00",
-  "notes": "# iReader v1.4.29\n\n- 正文左侧边缘支持直接上下滑动调整亮度，无需先长按等待，同时保持左区轻点翻页与横向滑动互不冲突。\n- 全面屏阅读时默认透明显示底部手势条（小白条），上滑一次即可直接返回桌面；同时在「阅读偏好」中提供「阅读时显示底部手势条」开关，可按需切换纯沉浸隐藏模式。\n- 修复阅读内「阅读偏好」抽屉底部选项截断与右侧滚动条重叠穿模的问题。",
+  "versionCode": 114,
+  "versionName": "1.4.30",
+  "tagName": "v1.4.30",
+  "title": "iReader v1.4.30",
+  "publishedAt": "2026-12-20T23:42:28+08:00",
+  "notes": "# iReader v1.4.30\n\n- 新增搜书加架前「正文试读预览」功能：点开搜索书籍详情即可在暖纸预览卡内自动试读正文，支持切换「上章 / 下章 / 看最新章」，直观查看书源排版与分段效果后再决定入架或换源。\n- 新增正文分段质量自动提示：预览时自动统计段落与字数，遇到长正文挤在极少段落的情况会高亮标注「疑似未分段」，多源来回切换对比缓存秒开、无需重复等待。",
   "apkName": "iReader-online.apk",
-  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.29/iReader-online.apk",
-  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.29",
+  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.30/iReader-online.apk",
+  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.30",
   "sizeBytes": 2636439,
-  "sha256": "cc49fc02fc2da7c6cea3235b554bfe21847615a08c6e16ff12ab89d8c9ef13fa",
+  "sha256": "919f732d15dd174fcd8f1958cbb847d3ee6d91dfd344e07498fa002eb23fe0b2",
   "mirrors": []
 }
