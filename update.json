@@ -1,14 +1,14 @@
 {
-  "versionCode": 114,
-  "versionName": "1.4.30",
-  "tagName": "v1.4.30",
-  "title": "iReader v1.4.30",
-  "publishedAt": "2026-12-20T23:42:28+08:00",
-  "notes": "# iReader v1.4.30\n\n- 新增搜书加架前「正文试读预览」功能：点开搜索书籍详情即可在暖纸预览卡内自动试读正文，支持切换「上章 / 下章 / 看最新章」，直观查看书源排版与分段效果后再决定入架或换源。\n- 新增正文分段质量自动提示：预览时自动统计段落与字数，遇到长正文挤在极少段落的情况会高亮标注「疑似未分段」，多源来回切换对比缓存秒开、无需重复等待。",
+  "versionCode": 115,
+  "versionName": "1.4.31",
+  "tagName": "v1.4.31",
+  "title": "iReader v1.4.31",
+  "publishedAt": "2026-12-23T00:26:58+08:00",
+  "notes": "# iReader v1.4.31\n\n- 新增「左侧滑动调节亮度」设置开关（默认开启）：可在外部「设置 → 阅读偏好」或阅读内「更多 → 阅读偏好」中随时开启或关闭正文左边缘滑动调亮手势，按个人习惯避免误触。",
   "apkName": "iReader-online.apk",
-  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.30/iReader-online.apk",
-  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.30",
+  "apkUrl": "https://github.com/moxi9997/iReader-releases/releases/download/v1.4.31/iReader-online.apk",
+  "htmlUrl": "https://github.com/moxi9997/iReader-releases/releases/tag/v1.4.31",
   "sizeBytes": 2636439,
-  "sha256": "919f732d15dd174fcd8f1958cbb847d3ee6d91dfd344e07498fa002eb23fe0b2",
+  "sha256": "55bd6d2c753426e5c718331128036fee15728590c4dfe35151dc3ed58c10c1c8",
   "mirrors": []
 }
