@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "channel": "community",
-  "version": 8,
+  "version": 9,
   "minAppVersionCode": 84,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-23",
   "sources": [
     {
       "bookSourceUrl": "https://www.dbxsd.com",
@@ -365,36 +365,6 @@
       }
     },
     {
-      "bookSourceUrl": "http://www.biquge001.com",
-      "bookSourceName": "笔趣阁",
-      "bookSourceGroup": "体检通过",
-      "enabled": true,
-      "searchUrl": "http://www.biquge001.com/modules/article/search.php?searchkey={{key}}&page={{page}},{\n  \"charset\": \"gbk\"\n}",
-      "ruleSearch": {
-        "bookList": "class.grid@tag.tr",
-        "name": "tag.td.0@tag.a@text",
-        "author": "tag.td.2@text",
-        "bookUrl": "tag.td.0@tag.a@href",
-        "lastChapter": "tag.td.1@tag.a@text",
-        "kind": "tag.td.4@text&&\ntag.td.5@text"
-      },
-      "ruleBookInfo": {
-        "name": "id.info@tag.h1@text",
-        "author": "id.info@tag.p.0@tag.a@text",
-        "intro": "id.intro@text",
-        "lastChapter": "id.info@tag.p.3@tag.a@text",
-        "coverUrl": "id.fmimg@img@src"
-      },
-      "ruleToc": {
-        "chapterList": "id.list@tag.dd",
-        "chapterName": "tag.a@text",
-        "chapterUrl": "tag.a@href"
-      },
-      "ruleContent": {
-        "content": "id.content@html##笔趣阁 最新永久.*相互转告，谢谢！"
-      }
-    },
-    {
       "bookSourceUrl": "https://www.23hh.la",
       "bookSourceName": "爱尚小说网",
       "bookSourceGroup": "体检通过",
@@ -749,6 +719,33 @@
         "content": "id.chaptercontent@textNodes"
       },
       "bookSourceGroup": "体检通过"
+    },
+    {
+      "bookSourceUrl": "https://www.dingdian888.com",
+      "bookSourceName": "顶点小说",
+      "bookSourceGroup": "体检通过",
+      "enabled": true,
+      "searchUrl": "https://www.dingdian888.com/s.php,{\n  \"body\": \"s={{key}}&submit=\",\n  \"method\": \"POST\"\n}",
+      "ruleSearch": {
+        "bookList": "class.lastupdate@tag.li",
+        "name": "class.name@text",
+        "author": "class.zuo@text",
+        "bookUrl": "class.name@a.0@href",
+        "lastChapter": "class.jie@text",
+        "kind": "class.lei@text"
+      },
+      "ruleBookInfo": {
+        "intro": "class.hang_3@text",
+        "coverUrl": "class.border_left_a@img@src"
+      },
+      "ruleToc": {
+        "chapterList": "class.fen_4@li",
+        "chapterName": "tag.a@text",
+        "chapterUrl": "tag.a@href"
+      },
+      "ruleContent": {
+        "content": "class.neirong@div.4@textNodes"
+      }
     }
   ]
 }
